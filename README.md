@@ -45,10 +45,19 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 * [#1176](https://github.com/argoproj-labs/argocd-agent/pull/1176): fix(e2e): wait for agents to connect before running tests
 * [#1173](https://github.com/argoproj-labs/argocd-agent/pull/1173): fix: stop leaking redis subscription goroutines in agent and principal
 
+**[Headlamp](https://github.com/kubernetes-sigs/headlamp) (Extensible Kubernetes web UI)**
+
+* [#8661](https://github.com/kubernetes-sigs/headlamp/pull/8661): charts: tests: Quote OIDC values in the token broadcast template
+* [#8190](https://github.com/kubernetes-sigs/headlamp/pull/8190): frontend: project: Ignore the dialog's own writes in conflict checks
+* [#8067](https://github.com/kubernetes-sigs/headlamp/pull/8067): charts: deployment: values: Add oidc useTokenBroadcast
+
 **[Istio Headlamp plugin](https://github.com/eottabom/istio-headlamp-plugin) (Istio service mesh UI for Headlamp)**
 
+* [#22](https://github.com/eottabom/istio-headlamp-plugin/pull/22): fix: read the workload Mesh column from the pods, not the pod template
+* [#18](https://github.com/eottabom/istio-headlamp-plugin/pull/18): fix: recognise a GKE managed control plane in the mesh overview
 * [#17](https://github.com/eottabom/istio-headlamp-plugin/pull/17): dev: one entrypoint for running the plugin in a local Headlamp
 * [#16](https://github.com/eottabom/istio-headlamp-plugin/pull/16): ci: measure unit-test coverage and show it in the job summary
+* [#15](https://github.com/eottabom/istio-headlamp-plugin/pull/15): fix: detect istio-proxy injected as a native sidecar
 * [#2](https://github.com/eottabom/istio-headlamp-plugin/pull/2): fix: find the Istio control plane outside istio-system
 
 **[OpenShift GitOps operator](https://github.com/redhat-developer/gitops-operator) (Argo CD on OpenShift)**
