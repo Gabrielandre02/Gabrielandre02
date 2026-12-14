@@ -34,6 +34,7 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 * [#1204](https://github.com/argoproj-labs/argocd-agent/pull/1204): test(kube): add unit coverage for the kubernetes client helpers
 * [#1203](https://github.com/argoproj-labs/argocd-agent/pull/1203): test(appproject): add unit coverage for the appproject manager
 * [#1202](https://github.com/argoproj-labs/argocd-agent/pull/1202): test(repository): add unit coverage for the repository manager
+* [#1201](https://github.com/argoproj-labs/argocd-agent/pull/1201): fix(replication): do not hold the forwarder lock while sending to a replica
 * [#1198](https://github.com/argoproj-labs/argocd-agent/pull/1198): test(replication): add unit coverage for the event forwarder
 * [#1197](https://github.com/argoproj-labs/argocd-agent/pull/1197): test(event): add unit coverage for event construction and parsing
 * [#1196](https://github.com/argoproj-labs/argocd-agent/pull/1196): test(redisproxy): add unit coverage across parsing, config and connection handling
@@ -53,6 +54,7 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 
 **[Istio Headlamp plugin](https://github.com/eottabom/istio-headlamp-plugin) (Istio service mesh UI for Headlamp)**
 
+* [#55](https://github.com/eottabom/istio-headlamp-plugin/pull/55): fix: keep Istio sections, links and waypoint coverage in their own cluster
 * [#22](https://github.com/eottabom/istio-headlamp-plugin/pull/22): fix: read the workload Mesh column from the pods, not the pod template
 * [#18](https://github.com/eottabom/istio-headlamp-plugin/pull/18): fix: recognise a GKE managed control plane in the mesh overview
 * [#17](https://github.com/eottabom/istio-headlamp-plugin/pull/17): dev: one entrypoint for running the plugin in a local Headlamp
@@ -62,6 +64,10 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 
 **[OpenShift GitOps operator](https://github.com/redhat-developer/gitops-operator) (Argo CD on OpenShift)**
 
+* [#1635](https://github.com/redhat-developer/gitops-operator/pull/1635): chore(e2e): Use DeferCleanup for namespace cleanup kept in spec variables in sequential tests
+* [#1634](https://github.com/redhat-developer/gitops-operator/pull/1634): chore(e2e): Use DeferCleanup for the remaining cleanup in parallel tests
+* [#1614](https://github.com/redhat-developer/gitops-operator/pull/1614): chore(e2e): Resolve the default instance markers in the E2E tests
+* [#1613](https://github.com/redhat-developer/gitops-operator/pull/1613): fix(namespace-management): enqueue the instance when consent is withdrawn
 * [#1569](https://github.com/redhat-developer/gitops-operator/pull/1569): test(dex): use an unknown TLS group in the unsupported curves case
 * [#1539](https://github.com/redhat-developer/gitops-operator/pull/1539): chore(e2e): Use DeferCleanup instead of AfterEach cleanup in sequential tests
 * [#1538](https://github.com/redhat-developer/gitops-operator/pull/1538): chore(e2e): Use DeferCleanup instead of AfterEach cleanup in parallel tests 1-007 to 1-070
