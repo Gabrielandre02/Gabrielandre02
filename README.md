@@ -54,6 +54,8 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 
 **[Istio Headlamp plugin](https://github.com/eottabom/istio-headlamp-plugin) (Istio service mesh UI for Headlamp)**
 
+* [#75](https://github.com/eottabom/istio-headlamp-plugin/pull/75): fix: sort the Pods and workloads lists by their Mesh column
+* [#57](https://github.com/eottabom/istio-headlamp-plugin/pull/57): fix: show Mesh Overview and Waypoints once per selected cluster
 * [#55](https://github.com/eottabom/istio-headlamp-plugin/pull/55): fix: keep Istio sections, links and waypoint coverage in their own cluster
 * [#22](https://github.com/eottabom/istio-headlamp-plugin/pull/22): fix: read the workload Mesh column from the pods, not the pod template
 * [#18](https://github.com/eottabom/istio-headlamp-plugin/pull/18): fix: recognise a GKE managed control plane in the mesh overview
