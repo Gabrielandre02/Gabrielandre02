@@ -7,6 +7,9 @@ include:
     - "kubernetes-sigs/headlamp"
     - "redhat-developer/gitops-operator"
     - "eottabom/istio-headlamp-plugin"
+    - "argoproj/argo-cd"
+    - "kodustech/kodus-installer"
+    - "thiago4go/kubernetes-security-kcsa-mock"
 
 repo_overrides:
   argoproj-labs/argocd-agent:
@@ -21,6 +24,15 @@ repo_overrides:
   eottabom/istio-headlamp-plugin:
     display_name: "Istio Headlamp plugin"
     description: "Istio service mesh UI for Headlamp"
+  argoproj/argo-cd:
+    display_name: "Argo CD"
+    description: "Declarative GitOps CD for Kubernetes"
+  kodustech/kodus-installer:
+    display_name: "Kodus installer"
+    description: "Installer and Helm chart for Kodus"
+  thiago4go/kubernetes-security-kcsa-mock:
+    display_name: "KCSA mock exam"
+    description: "Kubernetes and Cloud Native Security Associate practice exam"
 
 output:
   file: "README.md"
