@@ -24,6 +24,10 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 
 #### Merged pull requests
 
+**[Argo CD](https://github.com/argoproj/argo-cd) (Declarative GitOps CD for Kubernetes)**
+
+* [#31477](https://github.com/argoproj/argo-cd/pull/31477): fix(oidc): delete state cookie after login and explain stale callback reloads (#9076)
+
 **[Argo CD Agent](https://github.com/argoproj-labs/argocd-agent) (Multi-cluster architecture for Argo CD)**
 
 * [#1230](https://github.com/argoproj-labs/argocd-agent/pull/1230): fix(principal): add the refresh annotation to an application that has no annotations
@@ -63,6 +67,14 @@ I contribute to open source projects in the Kubernetes and GitOps ecosystem.
 * [#16](https://github.com/eottabom/istio-headlamp-plugin/pull/16): ci: measure unit-test coverage and show it in the job summary
 * [#15](https://github.com/eottabom/istio-headlamp-plugin/pull/15): fix: detect istio-proxy injected as a native sidecar
 * [#2](https://github.com/eottabom/istio-headlamp-plugin/pull/2): fix: find the Istio control plane outside istio-system
+
+**[KCSA mock exam](https://github.com/thiago4go/kubernetes-security-kcsa-mock) (Kubernetes and Cloud Native Security Associate practice exam)**
+
+* [#45](https://github.com/thiago4go/kubernetes-security-kcsa-mock/pull/45): Source add/docker compose and docker build
+
+**[Kodus installer](https://github.com/kodustech/kodus-installer) (Installer and Helm chart for Kodus)**
+
+* [#77](https://github.com/kodustech/kodus-installer/pull/77): feat(chart): GitOps-friendly knobs — scheduling, MongoDB URI, migration annotations, bundled existingSecret
 
 **[OpenShift GitOps operator](https://github.com/redhat-developer/gitops-operator) (Argo CD on OpenShift)**
 
